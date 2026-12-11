@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://muhammadramadhanaj-hash.github.io/commonplate/sitemap.xml
