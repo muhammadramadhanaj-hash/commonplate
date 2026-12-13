@@ -6,7 +6,7 @@ img{max-width:100%;display:block}
 a{color:inherit}
 button,input{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none}
-h1,h2,.word,blockquote{font-family:"Lilita One",system-ui,sans-serif;font-weight:400;line-height:1.04}
+h1,h2,.word,blockquote{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.02em}
 h2{font-size:clamp(2.1rem,5.2vw,3.6rem)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 
@@ -30,13 +30,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .actions.center{justify-content:center}
 
 .hero{position:relative;background:var(--o);color:#fff;display:grid;grid-template-columns:.95fr 1.05fr;gap:2vw;align-items:center;padding:clamp(28px,5vw,64px) 4vw 56px;min-height:calc(100svh - 92px);overflow:hidden}
-.giant{position:absolute;left:0;bottom:-.16em;width:100%;font:400 16.4vw/1 "Lilita One",sans-serif;color:var(--od);opacity:.45;white-space:nowrap;text-align:center;pointer-events:none}
+.giant{position:absolute;left:0;bottom:-.16em;width:100%;font:800 16.4vw/1 "Bricolage Grotesque",sans-serif;color:var(--od);opacity:.45;white-space:nowrap;text-align:center;pointer-events:none}
 .copy,.stage{position:relative;z-index:1}
 .status{display:inline-flex;align-items:center;gap:10px;background:rgba(42,19,6,.28);border-radius:99px;padding:7px 16px;font-weight:700;font-size:.9rem}
 .status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--sun)}
 .status.open::before{background:#7dff8f;animation:pulse 1.8s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(125,255,143,.8)}100%{box-shadow:0 0 0 10px rgba(125,255,143,0)}}
-h1{white-space:nowrap;font-size:clamp(2.2rem,4.8vw,5.4rem);margin:18px 0 6px}
+h1{font-size:clamp(3rem,6.4vw,6.2rem);letter-spacing:-.035em;margin:18px 0 6px}
 h1 em{font-style:normal;color:var(--sun)}
 .lead{max-width:40ch;font-size:1.1rem;margin:14px 0 28px}
 .proof{margin-top:26px;font-weight:600}.proof b{color:var(--sun);font-size:1.25rem}.proof span{opacity:.75;font-size:.85rem}
@@ -46,11 +46,11 @@ h1 em{font-style:normal;color:var(--sun)}
 .heroimg.out{opacity:0;transform:translateX(-12%) rotate(-30deg) scale(.8)}
 .heroimg.in{transition:none;opacity:0;transform:translateX(14%) rotate(30deg) scale(.8)}
 .ring{position:absolute;left:0;top:0;width:100%;height:88%;animation:spin 40s linear infinite}
-.ring text{fill:var(--peach);font:400 10.5px "Lilita One",sans-serif;letter-spacing:1px}
+.ring text{fill:var(--peach);font:800 10.5px "Bricolage Grotesque",sans-serif;letter-spacing:1px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .pricetag{position:absolute;right:0;bottom:15%;background:var(--cream);color:var(--ink);border-radius:20px;padding:14px 18px;rotate:-4deg;box-shadow:0 18px 30px -14px rgba(60,18,0,.7);display:grid;gap:2px;max-width:220px}
 .pricetag span{font-weight:700;line-height:1.3}
-.pricetag b{font:400 2rem/1.1 "Lilita One",sans-serif;color:var(--od)}
+.pricetag b{font:800 2rem/1.1 "Bricolage Grotesque",sans-serif;color:var(--od)}
 .pricetag button{justify-self:start;font-weight:800;color:var(--od);text-decoration:underline;padding:2px 0}
 .thumbs{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px}
 .thumb{width:66px;height:66px;border-radius:50%;background:var(--cream);padding:5px;transition:transform .2s;position:relative}
@@ -59,7 +59,7 @@ h1 em{font-style:normal;color:var(--sun)}
 .thumb.on{background:var(--sun);transform:translateY(-8px) scale(1.1)}
 
 .ticker{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;rotate:-1.2deg;margin:-14px -20px 0;position:relative;z-index:2}
-.ticker div{display:inline-flex;gap:28px;align-items:center;animation:slide 45s linear infinite;font:400 1.35rem "Lilita One",sans-serif}
+.ticker div{display:inline-flex;gap:28px;align-items:center;animation:slide 45s linear infinite;font:800 1.35rem "Bricolage Grotesque",sans-serif}
 .ticker i{font-style:normal;color:var(--o)}
 @keyframes slide{to{transform:translateX(-50%)}}
 
@@ -67,9 +67,9 @@ h1 em{font-style:normal;color:var(--sun)}
 .promo-img{position:relative}
 .promo-img img{width:100%;filter:drop-shadow(0 30px 24px rgba(40,10,0,.5));transition:transform .6s}
 .promo:hover .promo-img img{transform:rotate(14deg) scale(1.04)}
-.promo-img::after{content:"-50%";position:absolute;top:0;right:0;width:96px;height:96px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font:400 1.8rem "Lilita One",sans-serif;rotate:12deg}
+.promo-img::after{content:"-50%";position:absolute;top:0;right:0;width:96px;height:96px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font:800 1.8rem "Bricolage Grotesque",sans-serif;rotate:12deg}
 .kicker{font-weight:800;color:var(--sun);margin-bottom:6px}
-.big{margin:14px 0 6px;font-size:1.3rem}.big b{font:400 3.4rem/1 "Lilita One",sans-serif;color:var(--sun);margin-left:10px}
+.big{margin:14px 0 6px;font-size:1.3rem}.big b{font:800 3.4rem/1 "Bricolage Grotesque",sans-serif;color:var(--sun);margin-left:10px}
 .promo .btn{margin-top:20px}
 
 .wrap{width:min(1180px,92vw);margin:0 auto;padding:80px 0}
@@ -107,7 +107,7 @@ blockquote:nth-child(3)::before{color:var(--sun)}
 .where p{margin:14px 0}
 .apps-title{font-weight:800}
 .appbtns{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.app{display:grid;justify-items:center;padding:14px 8px;border-radius:20px;color:#fff;text-decoration:none;font:400 clamp(1.15rem,2.4vw,1.9rem)/1.2 "Lilita One",sans-serif;box-shadow:0 14px 22px -14px rgba(42,19,6,.8);transition:transform .2s}
+.app{display:grid;justify-items:center;padding:14px 8px;border-radius:20px;color:#fff;text-decoration:none;font:800 clamp(1.15rem,2.4vw,1.9rem)/1.2 "Bricolage Grotesque",sans-serif;box-shadow:0 14px 22px -14px rgba(42,19,6,.8);transition:transform .2s}
 .app small{font:700 .72rem "Plus Jakarta Sans",sans-serif;opacity:.9}
 .app:hover{transform:translateY(-5px) rotate(-1deg)}
 .gofood{background:#d8102a}.grab{background:#00883f}.shopee{background:#ee4d2d}
@@ -130,14 +130,14 @@ footer p+p{margin-top:8px}
 .qty button{width:30px;height:30px;border-radius:50%;background:#fff;border:2px solid var(--o);color:var(--od);font-weight:800}
 .drawer label{display:grid;gap:4px;font-weight:700;font-size:.9rem}
 .drawer input{border:2px solid #e3c4a8;background:#fff;border-radius:14px;padding:9px 14px;font-weight:400}
-.total{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto}.total b{font:400 2rem "Lilita One",sans-serif;color:var(--od)}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto}.total b{font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--od)}
 #send[aria-disabled=true]{opacity:.45;pointer-events:none}
 .shade{position:fixed;inset:0;background:rgba(42,19,6,.55);z-index:30;opacity:0;pointer-events:none;transition:opacity .3s}
 .shade.open{opacity:1;pointer-events:auto}
 dialog{margin:auto;border:0;border-radius:32px;background:var(--cream);color:var(--ink);padding:28px;width:min(420px,92vw);text-align:center}
 dialog::backdrop{background:rgba(42,19,6,.65)}
 dialog img{height:230px;width:100%;object-fit:contain;margin:12px 0;filter:drop-shadow(0 18px 14px rgba(60,20,0,.35))}
-dialog h3{font:400 1.8rem/1.2 "Lilita One",sans-serif;min-height:2.4em}
+dialog h3{font:800 1.8rem/1.2 "Bricolage Grotesque",sans-serif;min-height:2.4em}
 dialog #pickPrice{font-weight:800;color:var(--od);margin-bottom:16px}
 dialog .kicker{color:var(--od)}
 .toast{position:fixed;left:50%;bottom:24px;translate:-50% 150%;background:var(--ink);color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;z-index:50;transition:translate .3s;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis;visibility:hidden}
@@ -148,7 +148,7 @@ dialog .kicker{color:var(--od)}
 @media (max-width:860px){
   .bar nav{display:none}.cartbtn{margin-left:auto}.brand img{width:122px}
   .hero{grid-template-columns:1fr;min-height:0;padding-top:24px}
-  h1{font-size:clamp(2rem,10.4vw,4rem)}
+  h1{font-size:clamp(2.8rem,14vw,4.6rem)}
   .giant{display:none}
   .copy{display:contents}.status{justify-self:start;order:1}h1{order:2;margin:14px 0 0}.stage{order:3}.lead{order:4;margin:18px 0 20px}.copy .actions{order:5}.proof{order:6;margin-top:18px}
   .stage{width:min(100%,440px)}
