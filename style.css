@@ -26,11 +26,14 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .actions.center{justify-content:center}
 .meta{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:26px;font-weight:600;font-size:.95rem}
 .wrap{max-width:1120px;margin:0 auto;padding:72px 5vw}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(45%,220px),1fr));gap:16px}
 .cards article{background:#fff;border-radius:18px;overflow:hidden}
 .cards article div{padding:16px 18px 20px}
 .cards p{color:var(--o);font-weight:700;margin-top:6px}
-#menu{padding-top:0}
+.cat{color:var(--o);font-size:1.7rem;margin:28px 0 14px}
+.cards h4{font:700 1rem/1.35 "Plus Jakarta Sans",system-ui,sans-serif}
+.cards img{width:100%}
+.cards .ask{color:var(--ink);opacity:.65;font-weight:600}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px 56px}
 .cols h3{color:var(--o);margin:8px 0}
 ul{list-style:none;padding:0;margin-bottom:20px}
