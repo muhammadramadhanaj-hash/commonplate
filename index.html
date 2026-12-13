@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Common Plate Argopuro Semarang | Nasi Goreng Jando &amp; Camilan</title>
-<meta name="description" content="Common Plate di Jl. Argopuro 21 Semarang: nasi goreng jando, nasi campur, mie, pasta, dan camilan. Buka setiap hari 10.00–23.30. Pesan lewat GoFood, GrabFood, ShopeeFood.">
+<meta name="description" content="Common Plate di Jl. Argopuro 21 Semarang: nasi goreng jando, nasi campur, mie, pasta, dan camilan. Buka setiap hari 10.00–23.30. Pesan lewat WhatsApp, GoFood, GrabFood, ShopeeFood.">
 <link rel="canonical" href="https://muhammadramadhanaj-hash.github.io/commonplate/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Common Plate — Yang biasa, dibikin enak">
@@ -15,13 +15,12 @@
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"Common Plate Argopuro Semarang",
-"url":"https://muhammadramadhanaj-hash.github.io/commonplate/",
-"image":"https://muhammadramadhanaj-hash.github.io/commonplate/img/og.jpg",
-"telephone":"+62-823-2275-7380","servesCuisine":"Indonesia","priceRange":"Rp1–50.000","hasMenu":"https://muhammadramadhanaj-hash.github.io/commonplate/#menu",
+"url":"https://muhammadramadhanaj-hash.github.io/commonplate/","image":"https://muhammadramadhanaj-hash.github.io/commonplate/img/og.jpg","hasMenu":"https://muhammadramadhanaj-hash.github.io/commonplate/#menu",
+"telephone":"+62-823-2275-7380","servesCuisine":"Indonesia","priceRange":"Rp1–50.000",
 "address":{"@type":"PostalAddress","streetAddress":"Jl. Argopuro No.21, Lempongsari, Gajahmungkur","addressLocality":"Semarang","addressRegion":"Jawa Tengah","postalCode":"50231","addressCountry":"ID"},
 "geo":{"@type":"GeoCoordinates","latitude":-7.0048638,"longitude":110.4142408},
 "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"23:30"},
@@ -30,92 +29,237 @@
 </head>
 <body>
 <header class="bar">
-  <a href="#" class="brand"><img src="img/logo.png" alt="Common Plate" width="120"></a>
-  <nav><a href="#menu">Menu</a><a href="#lokasi">Lokasi</a><a class="btn small" href="#pesan">Pesan</a></nav>
+  <a href="#top" class="brand"><img src="img/logo.png" alt="Common Plate" width="104"></a>
+  <nav><a href="#menu">Menu</a><a href="#promo">Promo</a><a href="#ulasan">Ulasan</a><a href="#lokasi">Lokasi</a></nav>
+  <button type="button" class="cartbtn" id="openCart">Pesanan <b id="count">0</b></button>
 </header>
 
-<main>
+<main id="top">
 <section class="hero">
-  <div>
-    <p class="eyebrow">Argopuro · Semarang</p>
-    <h1>Yang biasa,<br>dibikin enak.</h1>
-    <p class="lead">Nasi goreng, nasi campur, mie, pasta, dan camilan sehari-hari. Kami ada di dalam café House of Dimantra.</p>
-    <p class="actions"><a class="btn light" href="#pesan">Pesan sekarang</a><a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.0048638,110.4142408">Petunjuk arah</a></p>
-    <p class="meta"><span>★ 5,0 · 23 ulasan Google (11 Des 2026)</span><span>Setiap hari 10.00–23.30</span></p>
+  <div class="giant" aria-hidden="true">COMMON PLATE</div>
+  <div class="copy">
+    <p class="status" id="status">Buka setiap hari 10.00–23.30</p>
+    <h1>Yang biasa,<br><em>dibikin enak.</em></h1>
+    <p class="lead">Nasi goreng, nasi campur, mie, pasta, dan camilan di Argopuro, Semarang. Makan di tempat, bawa pulang, atau diantar.</p>
+    <p class="actions"><a class="btn light" href="#menu">Lihat 26 menu</a><button type="button" class="btn line" id="pick">🎲 Bingung? Pilihkan</button></p>
+    <p class="proof"><b>★ 5,0</b> dari 23 ulasan Google <span>(11 Des 2026)</span></p>
   </div>
-  <img src="img/hero.jpg" alt="Nasi goreng jando dengan kerupuk di piring saji" width="900" height="720">
+  <div class="stage" id="stage">
+    <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><path id="c" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0" fill="none"/><text><textPath href="#c" textLength="548">YANG BIASA DIBIKIN ENAK ✺ COMMON PLATE ✺ SEMARANG ✺</textPath></text></svg>
+    <img id="heroImg" class="heroimg" src="img/p/jando.webp" alt="Nasi Goreng Jando Common Plate" width="620" height="620" fetchpriority="high">
+    <div class="pricetag"><span id="heroName">Nasi Goreng Jando</span><b id="heroPrice">Rp24.000</b><button type="button" id="heroAdd">+ Pesan ini</button></div>
+    <div class="thumbs"><button type="button" class="thumb on" data-id="jando" data-name="Nasi Goreng Jando" data-price="24000" aria-label="Tampilkan Nasi Goreng Jando"><img src="img/p/jando.webp" alt=""></button><button type="button" class="thumb" data-id="tongkol" data-name="Nasi Campur Tongkol Asap" data-price="25000" aria-label="Tampilkan Nasi Campur Tongkol Asap"><img src="img/p/tongkol.webp" alt=""></button><button type="button" class="thumb" data-id="aglio" data-name="Spaghetti Aglio e Olio" data-price="27000" aria-label="Tampilkan Spaghetti Aglio e Olio"><img src="img/p/aglio.webp" alt=""></button><button type="button" class="thumb" data-id="tahu-cabe" data-name="Tahu Cabe Garam" data-price="16000" aria-label="Tampilkan Tahu Cabe Garam"><img src="img/p/tahu-cabe.webp" alt=""></button><button type="button" class="thumb" data-id="roti-coklat" data-name="Roti Bakar Coklat" data-price="16000" aria-label="Tampilkan Roti Bakar Coklat"><img src="img/p/roti-coklat.webp" alt=""></button></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Nasi Goreng Jando</span><i>✺</i><span>Nasi Goreng Jawa</span><i>✺</i><span>Nasi Goreng Kambing</span><i>✺</i><span>Nasi Goreng Seafood</span><i>✺</i><span>Nasi Campur Tongkol Asap</span><i>✺</i><span>Nasi Campur Paru Balado</span><i>✺</i><span>Nasi Campur Paru Sambal Ijo</span><i>✺</i><span>Nasi Campur Chilli Padi</span><i>✺</i><span>Mie Goreng Jawa</span><i>✺</i><span>Mie Goreng Oriental</span><i>✺</i><span>Spaghetti Aglio e Olio</span><i>✺</i><span>Spaghetti Bolognese</span><i>✺</i><span>Nasi Goreng Jando</span><i>✺</i><span>Nasi Goreng Jawa</span><i>✺</i><span>Nasi Goreng Kambing</span><i>✺</i><span>Nasi Goreng Seafood</span><i>✺</i><span>Nasi Campur Tongkol Asap</span><i>✺</i><span>Nasi Campur Paru Balado</span><i>✺</i><span>Nasi Campur Paru Sambal Ijo</span><i>✺</i><span>Nasi Campur Chilli Padi</span><i>✺</i><span>Mie Goreng Jawa</span><i>✺</i><span>Mie Goreng Oriental</span><i>✺</i><span>Spaghetti Aglio e Olio</span><i>✺</i><span>Spaghetti Bolognese</span><i>✺</i></div></div>
+
+<section id="promo" class="promo reveal">
+  <div class="promo-img"><img src="img/p/poffertjes.webp" alt="Poffertjes Common Plate" loading="lazy" width="520" height="520"></div>
+  <div>
+    <p class="kicker">Promo</p>
+    <h2>Poffertjes<br>setengah harga</h2>
+    <p class="big"><s>Rp18.000</s> <b>Rp9.000</b></p>
+    <p>Hangat, bertabur gula halus. Pas buat teman ngobrol.</p>
+    <button type="button" class="btn light" data-add="poffertjes">Tambah ke pesanan</button>
+  </div>
 </section>
 
 <section id="menu" class="wrap">
-  <h2>Menu kami</h2>
-  <h3 class="cat">Nasi Goreng</h3>
-  <div class="cards">
-    <article><img src="img/menu-nasi-goreng-jando.jpg" alt="Nasi Goreng Jando Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Goreng Jando</h4><p>Rp24.000</p></div></article>
-    <article><img src="img/menu-nasi-goreng-jawa.jpg" alt="Nasi Goreng Jawa Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Goreng Jawa</h4><p>Rp26.000</p></div></article>
-    <article><img src="img/menu-nasi-goreng-kambing.jpg" alt="Nasi Goreng Kambing Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Goreng Kambing</h4><p>Rp30.000</p></div></article>
-    <article><img src="img/menu-nasi-goreng-seafood.jpg" alt="Nasi Goreng Seafood Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Goreng Seafood</h4><p>Rp26.000</p></div></article>
-    <article><img src="img/menu-nasi-goreng-sambal-ijo.jpg" alt="Nasi Goreng Sambal Ijo Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Goreng Sambal Ijo</h4><p>Rp30.000</p></div></article>
-    <article><img src="img/menu-nasi-ruwet.jpg" alt="Nasi Ruwet Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Ruwet</h4><p>Rp26.000</p></div></article>
+  <div class="head reveal"><h2>Mau makan apa hari ini?</h2><p>Cari, pilih, lalu kirim pesananmu lewat WhatsApp.</p></div>
+  <div class="tools">
+    <div class="chips" role="group" aria-label="Kategori"><button type="button" class="chip on" data-cat="all">Semua</button><button type="button" class="chip" data-cat="nasgor">Nasi Goreng</button><button type="button" class="chip" data-cat="campur">Nasi Campur</button><button type="button" class="chip" data-cat="mie">Mie &amp; Pasta</button><button type="button" class="chip" data-cat="camilan">Camilan</button><button type="button" class="chip" data-cat="tambahan">Tambahan</button></div>
+    <input type="search" id="search" placeholder="Cari menu, misalnya paru" aria-label="Cari menu">
   </div>
-  <h3 class="cat">Nasi Campur</h3>
-  <div class="cards">
-    <article><img src="img/menu-nasi-campur-tongkol-asap.jpg" alt="Nasi Campur Tongkol Asap Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Campur Tongkol Asap</h4><p>Rp25.000</p></div></article>
-    <article><img src="img/menu-nasi-campur-paru-balado.jpg" alt="Nasi Campur Paru Balado Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Campur Paru Balado</h4><p>Rp25.000</p></div></article>
-    <article><img src="img/menu-nasi-campur-paru-sambal-ijo.jpg" alt="Nasi Campur Paru Sambal Ijo Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Campur Paru Sambal Ijo</h4><p>Rp25.000</p></div></article>
-    <article><img src="img/menu-nasi-campur-chilli-padi.jpg" alt="Nasi Campur Chilli Padi Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Campur Chilli Padi</h4><p>Rp25.000</p></div></article>
-    <article><img src="img/menu-nasi-campur-ayam-taichan.jpg" alt="Nasi Campur Ayam Taichan Common Plate" width="600" height="600" loading="lazy"><div><h4>Nasi Campur Ayam Taichan</h4><p>Rp25.000</p></div></article>
+  <div class="grid" id="grid">
+<article class="dish" data-id="jando" data-name="Nasi Goreng Jando" data-price="24000" data-cat="nasgor">
+  <div class="plate"><img src="img/p/jando.webp" alt="Nasi Goreng Jando Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Goreng Jando</h3>
+  <div class="row"><p>Rp24.000</p><button class="add" type="button" aria-label="Tambah Nasi Goreng Jando ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="jawa" data-name="Nasi Goreng Jawa" data-price="26000" data-cat="nasgor">
+  <div class="plate"><img src="img/p/jawa.webp" alt="Nasi Goreng Jawa Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Goreng Jawa</h3>
+  <div class="row"><p>Rp26.000</p><button class="add" type="button" aria-label="Tambah Nasi Goreng Jawa ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="kambing" data-name="Nasi Goreng Kambing" data-price="30000" data-cat="nasgor">
+  <div class="plate"><img src="img/p/kambing.webp" alt="Nasi Goreng Kambing Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Goreng Kambing</h3>
+  <div class="row"><p>Rp30.000</p><button class="add" type="button" aria-label="Tambah Nasi Goreng Kambing ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="seafood" data-name="Nasi Goreng Seafood" data-price="26000" data-cat="nasgor">
+  <div class="plate"><img src="img/p/seafood.webp" alt="Nasi Goreng Seafood Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Goreng Seafood</h3>
+  <div class="row"><p>Rp26.000</p><button class="add" type="button" aria-label="Tambah Nasi Goreng Seafood ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="sambal-ijo" data-name="Nasi Goreng Sambal Ijo" data-price="30000" data-cat="nasgor">
+  <div class="plate"><img src="img/p/sambal-ijo.webp" alt="Nasi Goreng Sambal Ijo Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Goreng Sambal Ijo</h3>
+  <div class="row"><p>Rp30.000</p><button class="add" type="button" aria-label="Tambah Nasi Goreng Sambal Ijo ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="ruwet" data-name="Nasi Ruwet" data-price="26000" data-cat="nasgor">
+  <div class="plate"><img src="img/p/ruwet.webp" alt="Nasi Ruwet Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Ruwet</h3>
+  <div class="row"><p>Rp26.000</p><button class="add" type="button" aria-label="Tambah Nasi Ruwet ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="tongkol" data-name="Nasi Campur Tongkol Asap" data-price="25000" data-cat="campur">
+  <div class="plate"><img src="img/p/tongkol.webp" alt="Nasi Campur Tongkol Asap Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Campur Tongkol Asap</h3>
+  <div class="row"><p>Rp25.000</p><button class="add" type="button" aria-label="Tambah Nasi Campur Tongkol Asap ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="balado" data-name="Nasi Campur Paru Balado" data-price="25000" data-cat="campur">
+  <div class="plate"><img src="img/p/balado.webp" alt="Nasi Campur Paru Balado Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Campur Paru Balado</h3>
+  <div class="row"><p>Rp25.000</p><button class="add" type="button" aria-label="Tambah Nasi Campur Paru Balado ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="paru-ijo" data-name="Nasi Campur Paru Sambal Ijo" data-price="25000" data-cat="campur">
+  <div class="plate"><img src="img/p/paru-ijo.webp" alt="Nasi Campur Paru Sambal Ijo Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Campur Paru Sambal Ijo</h3>
+  <div class="row"><p>Rp25.000</p><button class="add" type="button" aria-label="Tambah Nasi Campur Paru Sambal Ijo ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="chilli" data-name="Nasi Campur Chilli Padi" data-price="25000" data-cat="campur">
+  <div class="plate"><img src="img/p/chilli.webp" alt="Nasi Campur Chilli Padi Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Campur Chilli Padi</h3>
+  <div class="row"><p>Rp25.000</p><button class="add" type="button" aria-label="Tambah Nasi Campur Chilli Padi ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="taichan" data-name="Nasi Campur Ayam Taichan" data-price="25000" data-cat="campur">
+  <div class="plate"><img src="img/p/taichan.webp" alt="Nasi Campur Ayam Taichan Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Nasi Campur Ayam Taichan</h3>
+  <div class="row"><p>Rp25.000</p><button class="add" type="button" aria-label="Tambah Nasi Campur Ayam Taichan ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="mie-jawa" data-name="Mie Goreng Jawa" data-price="26000" data-cat="mie">
+  <div class="plate"><img src="img/p/mie-jawa.webp" alt="Mie Goreng Jawa Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Mie Goreng Jawa</h3>
+  <div class="row"><p>Rp26.000</p><button class="add" type="button" aria-label="Tambah Mie Goreng Jawa ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="mie-oriental" data-name="Mie Goreng Oriental" data-price="26000" data-cat="mie">
+  <div class="plate"><img src="img/p/mie-oriental.webp" alt="Mie Goreng Oriental Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Mie Goreng Oriental</h3>
+  <div class="row"><p>Rp26.000</p><button class="add" type="button" aria-label="Tambah Mie Goreng Oriental ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="aglio" data-name="Spaghetti Aglio e Olio" data-price="27000" data-cat="mie">
+  <div class="plate"><img src="img/p/aglio.webp" alt="Spaghetti Aglio e Olio Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Spaghetti Aglio e Olio</h3>
+  <div class="row"><p>Rp27.000</p><button class="add" type="button" aria-label="Tambah Spaghetti Aglio e Olio ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="bolognese" data-name="Spaghetti Bolognese" data-price="27000" data-cat="mie">
+  <div class="plate"><img src="img/p/bolognese.webp" alt="Spaghetti Bolognese Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Spaghetti Bolognese</h3>
+  <div class="row"><p>Rp27.000</p><button class="add" type="button" aria-label="Tambah Spaghetti Bolognese ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="nusantara" data-name="Spaghetti Nusantara" data-price="27000" data-cat="mie">
+  <div class="plate"><img src="img/p/nusantara.webp" alt="Spaghetti Nusantara Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Spaghetti Nusantara</h3>
+  <div class="row"><p>Rp27.000</p><button class="add" type="button" aria-label="Tambah Spaghetti Nusantara ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="mix" data-name="Mix Platter" data-price="24000" data-cat="camilan">
+  <div class="plate"><img src="img/p/mix.webp" alt="Mix Platter Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Mix Platter</h3>
+  <div class="row"><p>Rp24.000</p><button class="add" type="button" aria-label="Tambah Mix Platter ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="mendoan" data-name="Mendoan" data-price="16000" data-cat="camilan">
+  <div class="plate"><img src="img/p/mendoan.webp" alt="Mendoan Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Mendoan</h3>
+  <div class="row"><p>Rp16.000</p><button class="add" type="button" aria-label="Tambah Mendoan ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="tahu-aci" data-name="Tahu Aci Sambal Kecap" data-price="16000" data-cat="camilan">
+  <div class="plate"><img src="img/p/tahu-aci.webp" alt="Tahu Aci Sambal Kecap Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Tahu Aci Sambal Kecap</h3>
+  <div class="row"><p>Rp16.000</p><button class="add" type="button" aria-label="Tambah Tahu Aci Sambal Kecap ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="tahu-cabe" data-name="Tahu Cabe Garam" data-price="16000" data-cat="camilan">
+  <div class="plate"><img src="img/p/tahu-cabe.webp" alt="Tahu Cabe Garam Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Tahu Cabe Garam</h3>
+  <div class="row"><p>Rp16.000</p><button class="add" type="button" aria-label="Tambah Tahu Cabe Garam ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="pisang" data-name="Pisang Goreng Madu" data-price="16000" data-cat="camilan">
+  <div class="plate"><img src="img/p/pisang.webp" alt="Pisang Goreng Madu Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Pisang Goreng Madu</h3>
+  <div class="row"><p>Rp16.000</p><button class="add" type="button" aria-label="Tambah Pisang Goreng Madu ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="poffertjes" data-name="Poffertjes" data-price="9000" data-cat="camilan">
+  <span class="tag">-50%</span><div class="plate"><img src="img/p/poffertjes.webp" alt="Poffertjes Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Poffertjes</h3>
+  <div class="row"><p><s>Rp18.000</s> Rp9.000</p><button class="add" type="button" aria-label="Tambah Poffertjes ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="roti-coklat" data-name="Roti Bakar Coklat" data-price="16000" data-cat="camilan">
+  <div class="plate"><img src="img/p/roti-coklat.webp" alt="Roti Bakar Coklat Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Roti Bakar Coklat</h3>
+  <div class="row"><p>Rp16.000</p><button class="add" type="button" aria-label="Tambah Roti Bakar Coklat ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="roti-keju" data-name="Roti Bakar Keju" data-price="16000" data-cat="camilan">
+  <div class="plate"><img src="img/p/roti-keju.webp" alt="Roti Bakar Keju Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Roti Bakar Keju</h3>
+  <div class="row"><p>Rp16.000</p><button class="add" type="button" aria-label="Tambah Roti Bakar Keju ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="ceplok" data-name="Telur Ceplok" data-price="5000" data-cat="tambahan">
+  <div class="plate"><img src="img/p/ceplok.webp" alt="Telur Ceplok Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Telur Ceplok</h3>
+  <div class="row"><p>Rp5.000</p><button class="add" type="button" aria-label="Tambah Telur Ceplok ke pesanan">+</button></div>
+</article>
+<article class="dish" data-id="dadar" data-name="Telur Dadar" data-price="5000" data-cat="tambahan">
+  <div class="plate"><img src="img/p/dadar.webp" alt="Telur Dadar Common Plate" loading="lazy" width="360" height="300"></div>
+  <h3>Telur Dadar</h3>
+  <div class="row"><p>Rp5.000</p><button class="add" type="button" aria-label="Tambah Telur Dadar ke pesanan">+</button></div>
+</article>
   </div>
-  <h3 class="cat">Mie &amp; Pasta</h3>
-  <div class="cards">
-    <article><img src="img/menu-mie-goreng-jawa.jpg" alt="Mie Goreng Jawa Common Plate" width="600" height="600" loading="lazy"><div><h4>Mie Goreng Jawa</h4><p>Rp26.000</p></div></article>
-    <article><img src="img/menu-mie-goreng-oriental.jpg" alt="Mie Goreng Oriental Common Plate" width="600" height="600" loading="lazy"><div><h4>Mie Goreng Oriental</h4><p>Rp26.000</p></div></article>
-    <article><img src="img/menu-spaghetti-aglio-e-olio.jpg" alt="Spaghetti Aglio e Olio Common Plate" width="600" height="600" loading="lazy"><div><h4>Spaghetti Aglio e Olio</h4><p>Rp27.000</p></div></article>
-    <article><img src="img/menu-spaghetti-bolognese.jpg" alt="Spaghetti Bolognese Common Plate" width="600" height="600" loading="lazy"><div><h4>Spaghetti Bolognese</h4><p>Rp27.000</p></div></article>
-    <article><img src="img/menu-spaghetti-nusantara.jpg" alt="Spaghetti Nusantara Common Plate" width="600" height="600" loading="lazy"><div><h4>Spaghetti Nusantara</h4><p>Rp27.000</p></div></article>
-  </div>
-  <h3 class="cat">Camilan</h3>
-  <div class="cards">
-    <article><img src="img/menu-mix-platter.jpg" alt="Mix Platter Common Plate" width="600" height="600" loading="lazy"><div><h4>Mix Platter</h4><p>Rp24.000</p></div></article>
-    <article><img src="img/menu-mendoan.jpg" alt="Mendoan Common Plate" width="600" height="600" loading="lazy"><div><h4>Mendoan</h4><p>Rp16.000</p></div></article>
-    <article><img src="img/menu-tahu-aci-sambal-kecap.jpg" alt="Tahu Aci Sambal Kecap Common Plate" width="600" height="600" loading="lazy"><div><h4>Tahu Aci Sambal Kecap</h4><p>Rp16.000</p></div></article>
-    <article><img src="img/menu-tahu-cabe-garam.jpg" alt="Tahu Cabe Garam Common Plate" width="600" height="600" loading="lazy"><div><h4>Tahu Cabe Garam</h4><p>Rp16.000</p></div></article>
-    <article><img src="img/menu-pisang-goreng-madu.jpg" alt="Pisang Goreng Madu Common Plate" width="600" height="600" loading="lazy"><div><h4>Pisang Goreng Madu</h4><p>Rp16.000</p></div></article>
-    <article><img src="img/menu-poffertjes.jpg" alt="Poffertjes Common Plate" width="600" height="600" loading="lazy"><div><h4>Poffertjes</h4><p><s class="ask">Rp18.000</s> Rp9.000 · promo 50%</p></div></article>
-    <article><img src="img/menu-roti-bakar-coklat.jpg" alt="Roti Bakar Coklat Common Plate" width="600" height="600" loading="lazy"><div><h4>Roti Bakar Coklat</h4><p>Rp16.000</p></div></article>
-    <article><img src="img/menu-roti-bakar-keju.jpg" alt="Roti Bakar Keju Common Plate" width="600" height="600" loading="lazy"><div><h4>Roti Bakar Keju</h4><p>Rp16.000</p></div></article>
-  </div>
-  <h3 class="cat">Tambahan</h3>
-  <div class="cards">
-    <article><img src="img/menu-telur-ceplok.jpg" alt="Telur Ceplok Common Plate" width="600" height="600" loading="lazy"><div><h4>Telur Ceplok</h4><p>Rp5.000</p></div></article>
-    <article><img src="img/menu-telur-dadar.jpg" alt="Telur Dadar Common Plate" width="600" height="600" loading="lazy"><div><h4>Telur Dadar</h4><p>Rp5.000</p></div></article>
-  </div>
+  <p class="empty" id="empty" hidden>Belum ada menu dengan kata itu. Coba “nasi”, “mie”, atau “tahu”.</p>
   <p class="note">Harga dapat berbeda di aplikasi pesan-antar.</p>
 </section>
 
-<section id="pesan" class="band">
-  <h2>Pesan dari mana saja</h2>
-  <p class="actions center">
-    <a class="btn light" href="https://gofood.link/a/ViwB7Jm">GoFood</a>
-    <a class="btn light" href="https://app.grab.com/s/LKqN5xG6">GrabFood</a>
-    <a class="btn light" href="https://shopee.co.id/universal-link/now-food/shop/23896044?deep_and_deferred=1&amp;shareChannel=copy_link">ShopeeFood</a>
-    <a class="btn line" href="https://wa.link/e7gi7z">WhatsApp</a>
-  </p>
+<section id="ulasan" class="reviews">
+  <div class="wrap">
+    <div class="head reveal"><h2>Kata yang sudah mampir</h2><p>Dikutip dari ulasan di Google Maps.</p></div>
+    <div class="quotes">
+      <blockquote class="reveal">“Nasgor Kambing + Nasgor Seafodnya mantap sekali.”</blockquote>
+      <blockquote class="reveal">“Menu cemilan cobain pisang gorengnya, Manis!”</blockquote>
+      <blockquote class="reveal">“Tempatnya oke banget pelayanannya juga lebih okee”</blockquote>
+    </div>
+    <p class="actions center"><a class="btn" href="https://g.page/r/CV_rfc-JS4bmEBM/review">Tulis ulasanmu</a></p>
+  </div>
 </section>
 
 <section id="lokasi" class="wrap where">
-  <div>
-    <h2>Mampir</h2>
-    <p>Jl. Argopuro No.21, Lempongsari, Gajahmungkur, Kota Semarang 50231<br>(di dalam café House of Dimantra)</p>
-    <p>Setiap hari, 10.00–23.30<br>Makan di tempat dan bawa pulang<br><a href="tel:+6282322757380">0823-2275-7380</a></p>
-    <p class="actions"><a class="btn" href="https://g.page/r/CV_rfc-JS4bmEBM/review">Tulis ulasan Google</a></p>
+  <div class="reveal">
+    <h2>Mampir, yuk</h2>
+    <p>Jl. Argopuro No.21, Lempongsari, Gajahmungkur, Semarang 50231<br><small>Di dalam café House of Dimantra</small></p>
+    <p>Setiap hari 10.00–23.30<br><a href="tel:+6282322757380">0823-2275-7380</a></p>
+    <p class="actions"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.0048638,110.4142408">Petunjuk arah</a></p>
+    <p class="apps">Atau pesan antar:
+      <a href="https://gofood.link/a/ViwB7Jm">GoFood</a>
+      <a href="https://app.grab.com/s/LKqN5xG6">GrabFood</a>
+      <a href="https://shopee.co.id/universal-link/now-food/shop/23896044?deep_and_deferred=1&amp;shareChannel=copy_link">ShopeeFood</a></p>
   </div>
   <iframe title="Peta lokasi Common Plate" loading="lazy" src="https://maps.google.com/maps?q=-7.0048638,110.4142408&amp;z=17&amp;output=embed"></iframe>
 </section>
 </main>
 
 <footer>
+  <p class="word">Common Plate</p>
   <p><a href="https://www.instagram.com/commonplateid/">Instagram</a> · <a href="https://www.tiktok.com/@commonplateid">TikTok</a> · <a href="https://linktr.ee/commonplateid">Linktree</a></p>
   <p>© 2026 Common Plate</p>
 </footer>
+
+<aside class="drawer" id="drawer" aria-label="Pesanan kamu" inert>
+  <div class="dhead"><h2>Pesananmu</h2><button type="button" id="closeCart" aria-label="Tutup">✕</button></div>
+  <ul id="items"></ul>
+  <p class="dempty" id="dempty">Masih kosong. Tekan tombol + pada menu.</p>
+  <label>Nama<input id="nama" autocomplete="name" placeholder="Nama pemesan"></label>
+  <label>Catatan<input id="catatan" placeholder="Misalnya: pedas sedang"></label>
+  <div class="total"><span>Perkiraan total</span><b id="total">Rp0</b></div>
+  <a class="btn wide" id="send" target="_blank" rel="noopener">Kirim lewat WhatsApp</a>
+  <small>Belum ada pembayaran. Pesanan dikonfirmasi oleh kami di WhatsApp.</small>
+</aside>
+<div class="shade" id="shade"></div>
+
+<dialog id="picker">
+  <p class="kicker">Hari ini kamu makan…</p>
+  <img id="pickImg" src="img/p/jando.webp" alt="">
+  <h3 id="pickName"></h3>
+  <p id="pickPrice"></p>
+  <p class="actions center"><button type="button" class="btn" id="pickAdd">Pesan ini</button><button type="button" class="btn ghost" id="pickAgain">Acak lagi</button><button type="button" class="btn ghost" id="pickClose">Tutup</button></p>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js?v=4"></script>
 </body>
 </html>
