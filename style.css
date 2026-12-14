@@ -149,7 +149,7 @@ dialog .kicker{color:var(--od)}
   .bar nav{display:none}.cartbtn{margin-left:auto}.brand img{width:122px}
   .hero{grid-template-columns:1fr;min-height:0;padding-top:24px}
   h1{font-size:clamp(2.8rem,14vw,4.6rem)}
-  .giant{display:none}
+  .giant{bottom:0;font-size:13.6vw}
   .copy{display:contents}.status{justify-self:start;order:1}h1{order:2;margin:14px 0 0}.stage{order:3}.lead{order:4;margin:18px 0 20px}.copy .actions{order:5}.proof{order:6;margin-top:18px}
   .stage{width:min(100%,440px)}
   .thumb{width:54px;height:54px}
